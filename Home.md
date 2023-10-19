@@ -32,7 +32,11 @@ git branch my-branch
 git checkout my-branch
 ```
 - now you should have switched from `(main)` to `(my-branch)` 
-- start working on your feature, add your changes via `git add .` and `git commit`
+- start working on your feature, add your changes via 
+```
+git add .
+git commit - m 'this is a commit message on my-branch'
+```
 
 ##  create a pull request 
 
