@@ -59,12 +59,23 @@ git push origin my-branch
     ```
 - alternatively, you can just visit the GitHub repository and do the Pull Request manually . It should say something like '[my-branch](https://github.com/nils-n/boo-army/tree/my-branch) had recent pushes 4 minutes ago' --> Click on `Compare and Pull Request` and create Request
 
-##  Approving and Reviewing Pull Requests 
+##  Approving and Reviewing Pull Requests (PR)
 
 - on GitHub 
 - each one of us can approve and review pull requests
 - click on `add Review` and if everything is green, click on `Merge Pull Request` or `Squash And Merge`
 - this should work in 95 % of all cases
+- once the PR is approved and merging is done, I usually delete the branch and start with a fresh branch for the next feature.
+```
+git checkout main
+git branch -D  my-branch
+```
+- Then, for the next feature, you can start fresh by pulling all the latest changes the shared GitHub `main` branch to your local `main` branch,  and start a fresh branch from there:
+```
+git checkout main
+git pull origin main
+git branch my-next-branch
+```
 
 ##  handling of merge conflicts 
 
