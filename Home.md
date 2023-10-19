@@ -58,6 +58,8 @@ git push origin my-branch
     remote:
     ```
 - alternatively, you can just visit the GitHub repository and do the Pull Request manually . It should say something like '[my-branch](https://github.com/nils-n/boo-army/tree/my-branch) had recent pushes 4 minutes ago' --> Click on `Compare and Pull Request` and create Request
+- post a message in our slack channel asking for someone to approve/review the PR 
+
 
 ##  Approving and Reviewing Pull Requests (PR)
 
@@ -76,8 +78,6 @@ git checkout main
 git pull origin main
 git branch my-next-branch
 ```
-
-- post a message in our slack channel asking for someone to approve/review the PR 
 
 ##  handling of merge conflicts 
 
