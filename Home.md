@@ -77,6 +77,8 @@ git pull origin main
 git branch my-next-branch
 ```
 
+- post a message in our slack channel asking for someone to approve/review the PR 
+
 ##  handling of merge conflicts 
 
 - in some rare cases GitHub cannot merge your branch with the main branch
