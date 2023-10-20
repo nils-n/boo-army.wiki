@@ -54,7 +54,7 @@ git push origin alex-branch
 
 ##  create a pull request 
 
-- visit our GitHub repository . It should say something like '[my-branch](https://github.com/nils-n/boo-army/tree/my-branch) had recent pushes 4 minutes ago' 
+- visit our GitHub repository . It should say something like 'alex-branch had recent pushes 4 minutes ago' 
 -  Click on `Compare and Pull Request` and create Request
 - post a message in our slack channel asking for someone to approve/review the PR 
 
@@ -70,6 +70,7 @@ git push origin alex-branch
 git checkout main
 git branch -D  my-branch
 ```
+- but it should be fine to just keep working on your branch
 - Then, for the next feature, you can start fresh by pulling all the latest changes the shared GitHub `main` branch to your local `main` branch,  and start a fresh branch from there:
 ```
 git checkout main
