@@ -25,39 +25,38 @@ git pull origin main
 ```
 - if it says `Already up to date.` you can now create a branch with
 ```
-git branch my-branch
+git branch alex-branch
 ```
-- you are still on the `main` branch, you just created the branch. To actually work on the branch, switch to it : 
+
+## Working on a branch
+
+- switch to your branch : 
 ```
-git checkout my-branch
+git checkout alex-branch
 ```
 - now you should have switched from `(main)` to `(my-branch)` 
+- get the latest changes from our shared Github
+```
+git pull origin main
+```
 - start working on your feature, add your changes via 
 ```
 git add .
 git commit - m 'this is a commit message on my-branch'
 ```
+- once finished  you can create a pull request to merge your code with the shared `main` branch
+
+```
+git push origin alex-branch
+```
+
+
 
 ##  create a pull request 
 
-- your are on `(my-branch)` and want to add your changes to our shared `main` branch
-- switch to your branch if needed 
-```
-git checkout my-branch
-```
-- push your changes to GitHub via 
-```
-git push origin my-branch
-```
-- usually this gives you already a link to create the pull request directly
-    ```zsh
-    remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
-    remote:
-    remote: Create a pull request for 'my-branch' on GitHub by visiting:
-    remote:      https://github.com/nils-n/boo-army/pull/new/my-branch
-    remote:
-    ```
-- alternatively, you can just visit the GitHub repository and do the Pull Request manually . It should say something like '[my-branch](https://github.com/nils-n/boo-army/tree/my-branch) had recent pushes 4 minutes ago' --> Click on `Compare and Pull Request` and create Request
+- usually you get a link after you pushed your code
+- you can just also visit the GitHub repository and do the Pull Request manually . It should say something like '[my-branch](https://github.com/nils-n/boo-army/tree/my-branch) had recent pushes 4 minutes ago' 
+-  Click on `Compare and Pull Request` and create Request
 - post a message in our slack channel asking for someone to approve/review the PR 
 
 
