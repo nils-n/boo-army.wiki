@@ -54,8 +54,7 @@ git push origin alex-branch
 
 ##  create a pull request 
 
-- usually you get a link after you pushed your code
-- you can just also visit the GitHub repository and do the Pull Request manually . It should say something like '[my-branch](https://github.com/nils-n/boo-army/tree/my-branch) had recent pushes 4 minutes ago' 
+- visit our GitHub repository . It should say something like '[my-branch](https://github.com/nils-n/boo-army/tree/my-branch) had recent pushes 4 minutes ago' 
 -  Click on `Compare and Pull Request` and create Request
 - post a message in our slack channel asking for someone to approve/review the PR 
 
