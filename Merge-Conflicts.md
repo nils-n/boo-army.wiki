@@ -5,7 +5,7 @@
 - this happens usually when 2 people work on the exact same part of the website -  GitHub doesn't want to make a call who is right and who is wrong
 - You have 2 Options from here: 
 - If it seems complicated: 
-   - go to slack and open a discussion po
+   - go to slack and open a discussion explaining the conflict
 - If it seems easy to merge: 
    - You could also try to solve the merge conflict on your own:
 
